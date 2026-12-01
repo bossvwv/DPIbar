@@ -47,7 +47,7 @@ git clone https://github.com/bossvwv/DPIbar.git
 cd DPIbar
 ```
 
-**4. Build and run:**
+**3. Build and run:**
 
 ```bash
 chmod +x build.sh
