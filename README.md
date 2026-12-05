@@ -57,7 +57,7 @@ open DPIBar.app
 
 To keep it permanently, drag `DPIBar.app` into `/Applications`. "Launch at Login" works best from there.
 
-**5. Allow Input Monitoring.** The app talks to the mouse over HID, so macOS needs to allow it:
+**4. Allow Input Monitoring.** The app talks to the mouse over HID, so macOS needs to allow it:
 
 1. Open **System Settings → Privacy & Security → Input Monitoring**.
 2. Switch **DPIBar** on. If it isn't listed, click **+** and add `DPIBar.app`.
